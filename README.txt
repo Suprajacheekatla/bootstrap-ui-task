@@ -34,12 +34,7 @@ Challenges:
 
 Deployment:
 GitHub Repo:  https://github.com/Suprajacheekatla/bootstrap-ui-task
-Live Link(Github Pages): 
-
-
-Time Taken: 2 Days (~6-7 hours total)
-Day 1 – Layout planning and research
-Day 2 – Implementation, testing, and styling
+Live Link(Github Pages): https://suprajacheekatla.github.io/bootstrap-ui-task/
 
 Final Outcome:
 Delivered a fully responsive, professional 3-page Bootstrap website with a modern purple gradient UI.
