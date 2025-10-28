@@ -33,7 +33,8 @@ Challenges:
 • Responsive forms → solved using container and grid system
 
 Deployment:
-GitHub Repo: https://github.com/yourusername/bootstrap-ui-task
+GitHub Repo:  https://github.com/Suprajacheekatla/bootstrap-ui-task
+Live Link(Github Pages): 
 
 
 Time Taken: 2 Days (~6-7 hours total)
